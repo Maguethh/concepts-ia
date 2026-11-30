@@ -1,0 +1,54 @@
+{
+ "eye": [
+  78.03,
+  141.99,
+  147.86
+ ],
+ "dir": [
+  -0.296,
+  -0.407,
+  -0.864
+ ],
+ "fov": 50.0,
+ "aspect": 1.7777777777777777,
+ "res": [
+  2560,
+  1440
+ ],
+ "grid": [
+  321,
+  181
+ ],
+ "bakeTorch": [
+  106.416,
+  141.99,
+  138.153
+ ],
+ "bakeI": 1400.0,
+ "bakeDecay": 0.85,
+ "mode": "head",
+ "times": {
+  "torch": 376.33976316452026,
+  "amb": 30.328197956085205
+ },
+ "samples": 128,
+ "reef": {
+  "scale": 348.26307869493354,
+  "front": 120,
+  "lat": 100.0,
+  "sizeMm": [
+   392,
+   560,
+   360
+  ],
+  "yawDeg": -71.12078539162646,
+  "location": [
+   72.973,
+   -22.524,
+   -68.321
+  ]
+ },
+ "credit": "« Steinhart Philippine Reef Buddha Wall » par California Academy of Sciences Viz Studio (CC BY-NC-ND 4.0, non modifié)",
+ "torchScale": 2.729824615753854,
+ "ambScale": 0.023260408090715657
+}

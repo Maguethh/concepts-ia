@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Abysse — Quatre mille mètres sous la lumière</title>
-  <meta name="description" content="Abysse 41. Un récit en cinq chapitres, du premier soleil à la plaine abyssale." />
-  <script type="module" crossorigin src="./assets/CLX5H_s7.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/CUw6vQ0I.css">
+  <meta name="description" content="Abysse 41. Un récit en cinq chapitres, du premier soleil aux abysses, et retour." />
+  <script type="module" crossorigin src="./assets/CF1-P9Gj.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/CbGgh621.css">
 </head>
 <body>
   <canvas id="gl"></canvas>
@@ -21,7 +21,7 @@
   <header class="ui top">
     <a class="brand" href="#" data-go="0">ABYSSE</a>
     <nav>
-      <a href="#" data-go="0.13">Le récit</a>
+      <a href="#" data-go="0.05">Le récit</a>
       <a href="#" data-go="1">La pièce</a>
     </nav>
     <button id="sound" type="button" aria-pressed="false"><span class="bars"><i></i><i></i><i></i></span><span class="lbl">Son</span></button>
@@ -34,28 +34,26 @@
     <div class="g-dive" id="dive"></div>
   </aside>
 
-  <section class="chap hero" data-in="0" data-out=".06">
+  <section class="chap hero" data-in="0" data-out=".04">
     <p class="kicker">Maison Abysse · Pièce de plongée</p>
     <h1 class="split">Il est des montres faites<br />pour la lumière.<br /><em>Celle-ci est née<br />pour l'obscurité.</em></h1>
     <p class="lead">Descendre</p>
   </section>
 
-  <!-- story ranges (scroll p): prologue 0–.06 · I .118–.215 · m1 .243–.312 · II .33–.436 · m2 .448–.484
-       · III .496–.572 · m3 .584–.626 · IV .64–.736 · m4 .748–.782 · V .80–.842 · épilogue > .895
-       moments (.moment) are full-screen lines between chapters; letters surface via data-split="chars" (src/ui/moments.css) -->
-  <section class="chap" data-in=".118" data-out=".215">
-    <p class="num">I</p>
-    <p class="kicker">Le premier soleil · Zéro mètre</p>
-    <h2 class="split">La mer s'allume<br />d'un bord à l'autre.</h2>
-    <p class="body split">L'or du matin cède au plein jour, et le monde n'a jamais été aussi clair. Sous la surface, quatre mille mètres de nuit attendent, immobiles, depuis toujours.</p>
-  </section>
+  <!-- story ranges (film p, src/main.js T, v4): hero 0–.04 · [the descent, clocked: 0–.24] · m1 .226–.27 · II .285–.35
+       · m2 .362–.392 · III .405–.47 · m3 .485–.52 · IV .535–.61 · m4 .625–.658 · m5 (the ascent) .698–.722
+       · V (the line, into the light) .729–.752 · [the white fade to the boat, clocked: .745–.862] · épilogue > .895
+       moments (.moment) are full-screen lines between chapters; letters surface via data-split="chars" (src/ui/moments.css);
+       .moment and [data-dwell] get more scroll distance (src/main.js DW) -->
+  <!-- chapter I (« La mer s'allume d'un bord à l'autre. ») is out of the flow since the opening became two sections:
+       the landing (the title) and the descent, played on its own clock -->
 
-  <!-- moment 1 · the watch goes through the surface; seen from below, the sky turns to a ceiling of quicksilver -->
-  <section class="chap center moment" data-in=".243" data-out=".312" style="--glow: 222, 230, 236">
+  <!-- moment 1 · the watch has gone through the surface; seen from below, the sky turns to a ceiling of quicksilver -->
+  <section class="chap center moment" data-in=".226" data-out=".27" style="--glow: 222, 230, 236">
     <p class="m-text" data-split="chars">Le temps d'un battement,<br />le ciel devient un plafond d'argent.</p>
   </section>
 
-  <section class="chap right" data-in=".33" data-out=".436">
+  <section class="chap right" data-in=".285" data-out=".35">
     <p class="num">II</p>
     <p class="kicker">Le passage · Trente mètres</p>
     <h2 class="split">Le monde se referme<br />sans un bruit.</h2>
@@ -63,11 +61,11 @@
   </section>
 
   <!-- moment 2 · the plunge from forty to a hundred metres: the day is only heard, no longer seen -->
-  <section class="chap center moment" data-in=".448" data-out=".484">
+  <section class="chap center moment" data-in=".362" data-out=".392">
     <p class="m-text" data-split="chars">Là-haut, le jour n'est plus<br />qu'une rumeur bleue.</p>
   </section>
 
-  <section class="chap" data-in=".496" data-out=".572">
+  <section class="chap" data-in=".405" data-out=".47">
     <p class="num">III</p>
     <p class="kicker">Le crépuscule · Trois cents mètres</p>
     <h2 class="split">Ici, le soleil<br />ne descend plus.</h2>
@@ -75,26 +73,32 @@
   </section>
 
   <!-- moment 3 · below the photic zone (300 → 800 m): the last ray, then the night that has no morning -->
-  <section class="chap center moment" data-in=".584" data-out=".626">
+  <section class="chap center moment" data-in=".485" data-out=".52">
     <p class="m-text" data-split="chars">Le dernier rayon s'arrête ici.<small>Plus bas, la nuit n'a jamais connu de matin.</small></p>
   </section>
 
-  <section class="chap right" data-in=".64" data-out=".736">
+  <section class="chap right" data-in=".535" data-out=".61">
     <p class="num">IV</p>
-    <p class="kicker">La plaine abyssale · Quatre mille mètres</p>
+    <p class="kicker">Les abysses · Quatre mille mètres</p>
     <h2 class="split">Quatre cents<br />atmosphères.<br /><em>Pas un tremblement.</em></h2>
-    <p class="body split">Une épave dort dans le noir, des êtres portent leur propre lumière. La lunette avance, cran après cran, et ne recule jamais.</p>
+    <p class="body split">Ici, des êtres portent leur propre lumière. La lunette avance, cran après cran, et ne recule jamais.</p>
     <p class="clicks"><span id="clicks">0</span> crans sur cent vingt</p>
   </section>
 
-  <!-- moment 4 · the landing on the abyssal plain, in the marine snow -->
-  <section class="chap center moment" data-in=".748" data-out=".782">
+  <!-- moment 4 · the passage of time: at the bottom of the dive, in the dark and the marine snow, only the lume -->
+  <section class="chap center moment" data-in=".625" data-out=".658">
     <p class="m-text" data-split="chars">Tout au fond,<br />le temps tombe en neige.</p>
   </section>
 
-  <section class="chap center" data-in=".80" data-out=".842">
-    <p class="num">V</p>
-    <h2 class="split"><em>Ce que l'on rapporte<br />des profondeurs<br />ne se raconte pas.</em></h2>
+  <!-- moment 5 · the ascent: the light comes back from above -->
+  <section class="chap center moment" data-in=".698" data-out=".722" style="--glow: 222, 236, 240">
+    <p class="m-text" data-split="chars">Puis la lumière revient,<br />une couleur après l'autre.</p>
+  </section>
+
+  <!-- V · v6: the watch is back out of the water (the breach, SURFACE_END in src/main.js); the line comes on the waterline
+       packshot and goes before the white fade to the boat (.836) -->
+  <section class="chap center moment" data-in=".803" data-out=".831" style="--glow: 236, 242, 244">
+    <p class="m-text" data-split="chars">Ce que l'on rapporte des profondeurs<br />ne se raconte pas.</p>
   </section>
 
   <section id="config" class="ui">
@@ -132,7 +136,7 @@
       <span class="edition">Quatre cents pièces numérotées</span>
       <button id="buy" type="button">Demander une présentation privée</button>
     </div>
-    <p class="fine">Maison fictive · Concept réalisé en temps réel<br>Textures des fonds : Poly Haven (CC0) · Thon : « Tuna Fish » par DittyDos (CC BY 4.0)<br>Raie : « Common Stingray » par Ian Christopher (CC BY 4.0) · Guppy : « Guppy Fish » par BlueMesh (CC BY 4.0) · Phare : « Reykjanes Lighthouse » par visitreykjanes (CC BY 4.0, modifié)<br>Bateau : « Wooden fishing boat » par ChristyMathews (CC BY 4.0)</p>
+    <p class="fine">Maison fictive · Concept réalisé en temps réel<br>Textures des fonds : Poly Haven (CC0) · Thon : « Tuna Fish » par DittyDos (CC BY 4.0)<br>Raie : « Common Stingray » par Ian Christopher (CC BY 4.0) · Guppy : « Guppy Fish » par BlueMesh (CC BY 4.0) · Phare : « Reykjanes Lighthouse » par visitreykjanes (CC BY 4.0, modifié)<br>Bateau : « Wooden fishing boat » par ChristyMathews (CC BY 4.0) · Voilier : « Sailboat » par Sergei (CC BY 4.0)</p>
   </section>
 
   <div id="frame" class="ui"><i class="t"></i><i class="r"></i><i class="b"></i><i class="l"></i></div>
@@ -140,6 +144,6 @@
     <span>Réf. AB·41</span><span>Titane grade 5</span><span>Saphir bombé</span><span>Étanche à 4 000 m</span><span>Série de 400 pièces</span>
   </div>
   <div class="ui hint" id="hint"><span>Descendre</span><i></i></div>
-  <div id="scroll"></div>
+  <div id="scroll"></div>
 </body>
 </html>
